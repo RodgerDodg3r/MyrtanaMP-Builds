@@ -1,0 +1,14 @@
+# The files of a release are attached to the releases on GitHub. They are too big for the history.
+/updates/
+/downloads/
+# Never for others
+*.key
+*.pem
+*.db
+saves/
+backups/
+logs/
+server.yml
+permissions.yml
+# Made from Gothic II
+*.map
